@@ -1,0 +1,32 @@
+# Android
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+*.apk
+*.aab
+!installer/PhoneCam.apk
+
+# Windows / Visual Studio
+windows/bin/
+windows/obj/
+windows/.vs/
+windows/x64/
+windows/Win32/
+windows/**/x64/
+windows/**/Win32/
+windows/**/Debug/
+windows/**/Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.tlog
+
+# Misc
+*.log
+Thumbs.db
+.docs/
